@@ -4,7 +4,7 @@
       "scripts": {
         "LaCentraleEnhancer": {
           "name": "LaCentraleEnhancer",
-          "version": "0.0.1",
+          "version": "0.0.2",
           "description": "Enhancements for lacentrale.fr.",
           "author": "Hogwai",
           "license": "MIT",
